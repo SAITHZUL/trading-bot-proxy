@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "functions": {
+    "api/signals.js": {
+      "memory": 128,
+      "maxDuration": 10
+    }
+  }
+}
+```
+
+Click **Commit changes**
+
+---
+
+## 🚀 **Step 4: Deploy to Vercel**
+
+1. Go to https://vercel.com/signup
+2. Click **Continue with GitHub**
+3. Authorize Vercel to access GitHub
+4. Click **Import Project**
+5. Find your `trading-bot-proxy` repository
+6. Click **Import**
+7. Click **Deploy**
+
+Wait for the deploy to finish... ✅
+
+---
+
+## 📍 **Step 5: Get Your Proxy URL**
+
+Once deployed, you'll see a URL like:
+```
+https://trading-bot-proxy-[random].vercel.app
+```
+
+Your **API endpoint** is:
+```
+https://trading-bot-proxy-[random].vercel.app/api/signals?key=YOUR_API_KEY
+```
+
+---
+
+## ✅ **Step 6: Test Your Proxy**
+
+Open this in your browser (replace with YOUR values):
+```
+https://trading-bot-proxy-[YOUR-ID].vercel.app/api/signals?key=tm-523cb1e3-c583-46a9-bb72-99e19e6399db
+```
+
+You should see JSON data! If you see data, it's working ✅
+
+---
+
+## 🎯 **Step 7: Tell Me Your URL**
+
+Once you have your Vercel URL, reply with:
+```
+https://your-url.vercel.app/api/signals
